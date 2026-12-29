@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SmartBiz Bot: atendimento automatizado para lojas, restaurantes, imobiliárias e serviços.">
+  <title>SmartBiz Bot | Atendimento inteligente para negócios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">S</span> SmartBiz<span>Bot</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#solucoes">Soluções</a><a href="#demo">Demonstração</a><a href="#como-funciona">Como funciona</a>
+    </nav>
+    <a class="nav-cta" href="#contacto">Solicitar demonstração</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> Atendimento digital para empresas</span>
+        <h1>O seu negócio não precisa de dormir para <em>atender bem.</em></h1>
+        <p>Um assistente no WhatsApp que responde a perguntas, apresenta produtos e ajuda a organizar pedidos e marcações, enquanto a sua equipa trata do resto.</p>
+        <div class="hero-actions"><a class="button primary" href="#demo">Experimentar demonstração</a><a class="button secondary" href="#solucoes">Explorar soluções</a></div>
+        <div class="trust-row"><span>✓ Respostas organizadas</span><span>✓ Configurado para cada negócio</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Pré-visualização ilustrativa de conversa">
+        <div class="visual-glow"></div>
+        <div class="chat-window">
+          <div class="chat-head"><div class="avatar">S</div><div><strong>Assistente SmartBiz</strong><small>Pré-visualização demonstrativa</small></div><span class="online"></span></div>
+          <div class="chat-body"><div class="day-label">HOJE</div><div class="bubble bot">Olá! Bem-vindo. Como posso ajudar?</div><div class="bubble user">Quero conhecer os produtos.</div><div class="bubble bot">Com todo o gosto. Posso mostrar o catálogo, preços e opções de entrega.</div><div class="quick-replies"><span>Ver catálogo</span><span>Falar com equipa</span></div></div>
+          <div class="chat-input">Escreva uma mensagem… <span>➤</span></div>
+        </div>
+        <div class="floating-note"><span class="note-icon">✦</span><div><strong>Feito à medida</strong><small>Adaptado ao seu negócio</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="solucoes">
+      <div class="section-heading"><span class="eyebrow">SOLUÇÕES</span><h2>Um assistente para cada tipo de negócio.</h2><p>Escolha a experiência que corresponde à forma como a sua empresa trabalha.</p></div>
+      <div class="solution-grid">
+        <article class="solution-card"><div class="solution-icon">▦</div><h3>SmartBiz Shop</h3><p>Apresente produtos, preços, disponibilidade e recolha pedidos de clientes.</p><a href="#demo" data-demo="shop">Ver demonstração <span>↗</span></a></article>
+        <article class="solution-card"><div class="solution-icon">♨</div><h3>SmartBiz Restaurant</h3><p>Partilhe o menu, receba pedidos e responda a dúvidas sobre horários e entregas.</p><a href="#demo" data-demo="restaurant">Ver demonstração <span>↗</span></a></article>
+        <article class="solution-card"><div class="solution-icon">⌂</div><h3>SmartBiz Imóveis</h3><p>Mostre imóveis, recolha preferências e organize pedidos de visita.</p><a href="#demo" data-demo="property">Ver demonstração <span>↗</span></a></article>
+        <article class="solution-card"><div class="solution-icon">◷</div><h3>SmartBiz Booking</h3><p>Explique serviços, recolha pedidos de marcação e encaminhe para a equipa.</p><a href="#demo" data-demo="booking">Ver demonstração <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="demo-section" id="demo">
+      <div class="demo-copy"><span class="eyebrow">DEMONSTRAÇÃO INTERACTIVA</span><h2>Veja como a conversa pode funcionar.</h2><p>Escolha um cenário e experimente as respostas de exemplo. Esta demonstração funciona localmente e não envia mensagens nem regista encomendas reais.</p><div class="scenario-list"><button class="scenario active" data-scenario="shop">Loja <span>→</span></button><button class="scenario" data-scenario="restaurant">Restaurante <span>→</span></button><button class="scenario" data-scenario="property">Imobiliária <span>→</span></button><button class="scenario" data-scenario="booking">Marcações <span>→</span></button></div></div>
+      <div class="demo-panel"><div class="demo-top"><div class="avatar">S</div><div><strong id="demo-name">SmartBiz Shop</strong><small><i></i> Exemplo interactivo</small></div><span class="dots">•••</span></div><div class="demo-messages" id="demo-messages" aria-live="polite"><div class="message bot-message">Olá! Bem-vindo à nossa loja. O que procura hoje?</div><div class="message user-message">Quero ver os produtos.</div><div class="message bot-message">Posso ajudar. Escolha uma opção abaixo.</div></div><div class="demo-options" id="demo-options"><button data-choice="catalog">Ver catálogo</button><button data-choice="hours">Horário</button><button data-choice="human">Falar com a equipa</button></div><div class="demo-foot">Demonstração ilustrativa <span>●</span></div></div>
+    </section>
+
+    <section class="section steps-section" id="como-funciona"><div class="section-heading"><span class="eyebrow">PROCESSO SIMPLES</span><h2>Da configuração ao atendimento.</h2></div><div class="steps"><article><b>01</b><h3>Conhecemos o negócio</h3><p>Definimos serviços, produtos, horários e perguntas frequentes.</p></article><article><b>02</b><h3>Personalizamos o bot</h3><p>Configuramos a identidade, o conteúdo e os fluxos de conversa.</p></article><article><b>03</b><h3>Ligamos e acompanhamos</h3><p>Preparação da integração WhatsApp e acesso de gestão, conforme os requisitos da plataforma.</p></article></div></section>
+
+    <section class="contact-section" id="contacto"><div><span class="eyebrow">FALE CONNOSCO</span><h2>Vamos simplificar o atendimento do seu negócio.</h2><p>Conte-nos o que a sua empresa precisa e preparemos uma demonstração adequada.</p></div><a class="button primary" href="mailto:albetinho2006@gmail.com?subject=Pedido%20de%20demonstra%C3%A7%C3%A3o%20SmartBiz%20Bot">Pedir demonstração ↗</a></section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">S</span> SmartBiz<span>Bot</span></a><p>Atendimento mais simples. Negócios mais organizados.</p><small>© <span id="year"></span> SmartBiz Bot. Todos os direitos reservados.</small></footer>
+</body>
+</html>
